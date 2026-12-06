@@ -9,7 +9,7 @@ C · C++ · Java · Python 코딩 메모장 (Windows). **그림 메모**로 화�
 
 ## 다운로드
 
-👉 **[최신 버전 받기](https://github.com/limgyumin-kr/code-memo-releases/releases/latest)** → Assets 의 `Code Memo_x.x.x_x64-setup.exe`
+👉 **[최신 버전 받기](https://github.com/limgyumin-kr/code-memo-releases/releases/latest)** → Assets 의 `Code.Memo_x.x.x_x64-setup.exe`
 
 - Windows 10 / 11 (64비트)
 - "Windows의 PC 보호" 창이 뜨면 **추가 정보 → 실행** (서명이 없는 개인 프로그램이라 뜨는 경고입니다)
