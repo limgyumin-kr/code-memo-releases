@@ -12,12 +12,13 @@ AI가 코드에서 오류가 날 것 같은 곳을 한글로 알려 주기도 �
 
 ■ 필요한 것
 - Windows 10 또는 11 PC (맥은 아직 안 돼)
+- 저장 공간 약 600MB (C · C++ · Java · Python 컴파일러가 함께 설치돼서 따로 깔 필요 없어)
 - 인터넷 (로그인·동기화·AI 기능에 필요)
 
 
 ■ 다운로드
 아래 링크에 들어가서 Assets 아래의
-「Code.Memo_0.2.2_x64-setup.exe」를 눌러 받아 줘. (GitHub 계정 없어도 돼)
+「Code.Memo_0.3.0_x64-setup.exe」를 눌러 받아 줘. (GitHub 계정 없어도 돼)
 https://github.com/limgyumin-kr/code-memo-releases/releases/latest
 
 ※ 브라우저가 "흔히 다운로드되는 파일이 아닙니다" 라고 하면
@@ -25,7 +26,7 @@ https://github.com/limgyumin-kr/code-memo-releases/releases/latest
 
 
 ■ 설치 방법 (3분)
-1. 받은 「Code.Memo_0.2.2_x64-setup.exe」를 더블클릭
+1. 받은 「Code.Memo_0.3.0_x64-setup.exe」를 더블클릭
 
 2. 파란색 "Windows의 PC 보호" 창이 뜨면
    → [추가 정보] 클릭 → [실행] 클릭
@@ -70,6 +71,11 @@ https://github.com/limgyumin-kr/code-memo-releases/releases/latest
        → 그 줄에 마우스를 올려 보기 / 줄 옆 색 점 눌러 보기
        → 왼쪽 목록에 생긴 '합친 메모'를 열고 코드 줄에 마우스 올려 보기
 [ ] 7-1. 파일 탐색기에서 .c / .py / .java / .cpp 파일을 코드 메모 위로 끌어다 놓기
+[ ] 7-2. 코드 메모에서 [▶ 실행] (F5) → 결과가 아래에 나오는지
+       → scanf / input() / Scanner 로 입력받는 코드면 맨 아래 칸에 입력하고 Enter
+       → 일부러 오류를 내 보고, 빨간 줄을 누르면 그 줄로 가는지
+       → 무한 반복 코드를 [■ 중지]로 멈출 수 있는지
+       ※ 백신이 막으면 "허용"을 눌러 줘 (F1 도움말 → 컴파일·실행 탭 참고)
 [ ] 8. [+ 프로젝트] 만들고 메모를 끌어서 넣기
 [ ] 9. 메모 삭제 → 왼쪽 아래 [🗑 휴지통]에서 되살리기
 [ ] 10. 왼쪽 아래 [백업] → 백업 만들기 / 메모를 파일로 저장
